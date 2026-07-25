@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  evolution:
+    image: atendai/evolution-api:v2.2.0
+    ports:
+      - "8080:8080"
+    environment:
+      DATABASE_ENABLED: "true"
+      DATABASE_PROVIDER: "sqlite"
+      DATABASE_CONNECTION_URI: "file:./evolution.db"
+      GLOBAL_API_KEY: "minhachavesecreta123"
+      INSTANCE_MODE: "whatsapp"
+      LANGUAGE: "pt-BR"
+      WA_BUSINESS_TOKEN: ""
+      WA_BUSINESS_URL: ""
+    volumes:
+      - evolution_data:/evolution/store
+volumes:
+  evolution_data:
