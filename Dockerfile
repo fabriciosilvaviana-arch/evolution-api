@@ -1,2 +1,2 @@
-FROM evoapicloud/evolution-api:v2.3.7
+FROM evoapicloud/evolution-api:v2.1.1
 EXPOSE 8080
